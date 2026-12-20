@@ -21,7 +21,7 @@
   "dependencies": {
     "@compas-oscd/core": "0.3.0",
     "@compas-oscd/open-scd": "0.36.0",
-    "@compas-oscd/plugins": "0.2.0",
+    "@compas-oscd/plugins": "0.2.1",
     "@compas-oscd/xml": "0.0.6",
     "@material/mwc-button": "0.22.1",
     "@material/mwc-dialog": "0.22.1",
